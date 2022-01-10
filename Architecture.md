@@ -12,6 +12,6 @@ Monolith application is divided into several microservices:
 - Postgres database for User
 - Postgres database for Ads
 
-### General arhictecture diagram:
+### General architecture diagram:
 
 ![architecture diagram](https://github.com/DmytroHavryshGoTo/code-sample-test/blob/main/readme-images/architecture-diagram.png)
